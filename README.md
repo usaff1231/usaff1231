@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Jesper Colin
 
-<!--
-**usaff1231/usaff1231** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Full Stack Web Developer
 
-Here are some ideas to get you started:
+I build fast, scalable web applications, from responsive user interfaces to secure backend services and APIs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+
+- **Frontend:** HTML, CSS, JavaScript, TypeScript, React
+- **Backend:** Node.js, Express, Python, REST APIs
+- **Databases:** PostgreSQL, MySQL, MongoDB
+- **Tools & Platforms:** Git, GitHub, Docker, Linux
+
+### What I Do
+
+- Responsive, accessible user interfaces
+- Secure REST APIs and backend services
+- Database design and optimization
+- Deployment, performance tuning, and maintenance
+
+### Connect
+
+- GitHub: [@usaff1231](https://github.com/usaff1231)
